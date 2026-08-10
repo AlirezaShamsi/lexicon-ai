@@ -56,11 +56,7 @@ Built by **[Alireza Shamsi](https://github.com/AlirezaShamsi)**.
 - Modern dark theme, rounded corners, no default-Qt look.
 - Two-page layout: **Home** (add + search + your word list) and **Dashboard** (statistics, practice, library filters) — kept deliberately separate so the home screen stays focused.
 
----
 
-## Screenshots
-
-*(Add screenshots here once you have some — drop PNGs into a `docs/screenshots/` folder and reference them like `![Home screen](docs/screenshots/home.png)`.)*
 
 ---
 
